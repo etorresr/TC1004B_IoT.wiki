@@ -9,3 +9,4 @@ Al seleccionar el administrador se debe escribir el código del dispositivo a in
 ![Screen Shot 2020-08-28 at 1 10 13](https://user-images.githubusercontent.com/49214324/91527379-4ca35880-e8cb-11ea-867a-382effb7f03f.png)
 Con estos pasos se podrá empezar a usar el ESP8266 para su programación. Los siguientes elementos del wiki te mostrarán los pasos a seguir
 
+[Wia y su implmentación con el esp8266](https://github.com/etorresr/TC1004B_IoT/wiki/Wia-y-su-implementaci%C3%B3n-con-el-ESP8266)
