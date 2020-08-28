@@ -1,3 +1,2 @@
 ### TC1004B_IoT wiki!
 Después de descargar Arduino IDE, se debe agregar a la lista de dispositivos a través de Archivo-->Preferencias. En la línea que menciona "Administrador de dispositivos adicionales" se debe agregar la siguiente URL : http://arduino.esp8266.com/stable/package_esp8266com_index.json
-![Screen Shot 2020-08-28 at 0 54 17](https://user-images.githubusercontent.com/49214324/91526332-0220dc80-e8c9-11ea-9324-06d3331d4d0b.png)
