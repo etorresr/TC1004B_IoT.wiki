@@ -4,3 +4,6 @@ Después de descargar Arduino IDE, se debe agregar a la lista de dispositivos a 
 Es importante ubicar en el menú del IDE de Arduino "Sketch". Ahí encontraremos la herramienta para agregar librerías desde el entorno de IDE o bien a través de un archivo .ZIP
 ![Screen Shot 2020-08-28 at 1 00 11](https://user-images.githubusercontent.com/49214324/91526886-419bf880-e8ca-11ea-819d-4a8ed56f36df.png)
 Enseguida se debe de instalar la paquetería asociada al dispositivo a través de "Herramientas-->Dispositivo-->Administrador de dipositivos"
+![Screen Shot 2020-08-28 at 1 06 31](https://user-images.githubusercontent.com/49214324/91527194-e3bbe080-e8ca-11ea-8669-54b3b5ef1190.png)
+Al seleccionar el administrador se debe escribir el código del dispositivo a instalar y solicitar la instalación
+ 
