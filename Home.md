@@ -8,3 +8,4 @@ Enseguida se debe de instalar la paquetería asociada al dispositivo a través d
 Al seleccionar el administrador se debe escribir el código del dispositivo a instalar y solicitar la instalación
 ![Screen Shot 2020-08-28 at 1 10 13](https://user-images.githubusercontent.com/49214324/91527379-4ca35880-e8cb-11ea-867a-382effb7f03f.png)
 Con estos pasos se podrá empezar a usar el ESP8266 para su programación. Los siguientes elementos del wiki te mostrarán los pasos a seguir
+
