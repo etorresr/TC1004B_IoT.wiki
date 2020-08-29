@@ -57,4 +57,17 @@ Al tener acceso al nodo de red y tener servicio de internet, se genran un mensaj
   Serial.print("IP address: ");
   Serial.println(WiFi.localIP());
   Serial.println("Connected"); 
+}
 ```
+
+En lazo se define que el dispositivo envíe cada 10 segundos un dato "data" con una etiqueta "hello-wia"
+
+```C
+void loop() {
+  root["name"] = "hello-wia"; // nombre del evento a reportar
+  root["data"] = 36.85; // valor a entregar
+  postToWia(root); // llamado a función que hace la cadena de información con la especificación de JSON
+  delay(10000);
+}
+```
+
