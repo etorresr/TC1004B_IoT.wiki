@@ -41,3 +41,4 @@ El entorno mostrará las claves necesarias para garantizar la confiabilidad de l
 
 A continuación se muestran los códigos con los que se realiza la transmisión de datos con los sensores desde el ESP8266 al espacio de trabajo que se acaba de crear. 
 
+[IoT c{odigo 1](https://github.com/etorresr/TC1004B_IoT/wiki/IoT-c%C3%B3digo1)
