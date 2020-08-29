@@ -51,3 +51,10 @@ void setup() {
     delay(5000);
   }
  ```
+Al tener acceso al nodo de red y tener servicio de internet, se genran un mensaje con la dirección IP asignada:
+
+```C
+  Serial.print("IP address: ");
+  Serial.println(WiFi.localIP());
+  Serial.println("Connected"); 
+```
