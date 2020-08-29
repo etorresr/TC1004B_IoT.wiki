@@ -24,7 +24,7 @@ Nos aparecerá la siguiente pantalla y le daremos click en la opción "Add devic
 ![wia7](https://user-images.githubusercontent.com/49214324/91627815-cdbc2780-e97f-11ea-8dac-5bfd503184e1.PNG)
 Es importante mencionar que en el espacio de trabajo se pueden tener más de un dispositivo conectado y enviando información. Se recomienda leer las condiciones de uso para ver las limitaciones de uso en el modo "comunitario"
 
-En la lista de dispositivos apareceren diferentes arquitecturas que son soportadas y documentadas por Wia. 
+En la lista de dispositivos apareceren diferentes arquitecturas que son soportadas y documentadas por Wia. Se seleccionará al fabricante Espressif
 ![wia8](https://user-images.githubusercontent.com/49214324/91627816-ce54be00-e97f-11ea-8e3d-8f5211daface.PNG)
 
 En este ejemplo tomamos el ESP8266
