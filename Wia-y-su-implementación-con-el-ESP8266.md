@@ -33,3 +33,5 @@ Se coloca un nombre al dispositivo para etiquetar los mensajes
 Al terminar el proceso de configuración, se obtendrá la siguiente pantalla
 ![wia10](https://user-images.githubusercontent.com/49214324/91627818-ceed5480-e97f-11ea-8ad4-ce7d0aae9290.PNG)
 
+El entorno mostrará las claves necesarias para garantizar la confiabilidad de los datos que se envían a la plataforma
+![wia12](https://user-images.githubusercontent.com/49214324/91628311-09f18700-e984-11ea-8925-d1c76fad2c5c.PNG)
