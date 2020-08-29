@@ -70,4 +70,19 @@ void loop() {
   delay(10000);
 }
 ```
+Por último se agrega la función que da el formato adecuado a la cadena de información que requiere el protocolo MQTT y Wia
 
+```C
+void postToWia(JsonObject& data) {
+  String dataStr = "";
+  serializeJson(data, dataStr);
+  httpClient.beginRequest();
+  httpClient.post(path);
+  httpClient.sendHeader("Content-Type", "application/json");
+  httpClient.sendHeader("Content-Length", dataStr.length());
+  httpClient.sendHeader("Authorization", "Bearer "  + String(device_secret_key));
+  httpClient.beginBody();
+  httpClient.print(dataStr);
+  httpClient.endRequest();
+}
+```
