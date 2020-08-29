@@ -15,4 +15,10 @@ const char* ssid = "TP-LinkA"; // nombre de la red a la que se va a conectar
 const char* password =  "80qrte20"; //password de la red
 const char* device_secret_key = "d_skB6rkuzU2hcXeG2"; //contraseña que se obtiene de la configuración del dispositivo en wia
 ```
+Los siguientes elementos no se deben alterar, pues son la dirección del servidor donde se ubica el broker, la trayectoria de almacenamiento de los evenetos y el puerto de servicio:
 
+ ```C
+char server[] = "api.wia.io"; // sitio web al que se enlaza
+char path[] = "/v1/events"; // trayectoria de los eventos a almacenar
+int port = 80; // puerto que atiende el servicio MQTT
+```
