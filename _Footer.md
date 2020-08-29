@@ -1,3 +1,3 @@
 **Tecnológico de Monterrey**
-**Campus Puebla**
-**Departamento de computación**
+___**Campus Puebla**
+___**Departamento de computación**
