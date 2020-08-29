@@ -86,3 +86,4 @@ void postToWia(JsonObject& data) {
   httpClient.endRequest();
 }
 ```
+El código completo se encuentra en la siguiente [liga](https://github.com/etorresr/TC1004B_IoT/blob/master/wia_mqtt.ino)
