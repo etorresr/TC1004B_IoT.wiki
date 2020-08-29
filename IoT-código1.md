@@ -32,4 +32,22 @@ HttpClient httpClient = HttpClient(client, server, port);
 StaticJsonDocument<200> jsonBuffer;
 JsonObject root = jsonBuffer.to<JsonObject>();
 ```
+Se inicializa el puerto serial para que se tenga una revisión de la información que se envía a la plataforma de Wia y el acceso al punto de red
 
+ ```C
+void setup() {
+  Serial.begin(115200); // Se habilita el puerto serial para detectar errores
+  while (!Serial) {
+    ; 
+  }
+  WiFi.begin(ssid, password);
+  Serial.print("Attempting to connect to SSID: ");
+  Serial.print(ssid);
+  // attempt to connect to WiFi network:
+  while (WiFi.status() != WL_CONNECTED) {
+    Serial.print(".");
+    // Connect to WPA/WPA2 network. Change this line if using open or WEP  network:
+    // wait 5 seconds for connection:
+    delay(5000);
+  }
+ ```
