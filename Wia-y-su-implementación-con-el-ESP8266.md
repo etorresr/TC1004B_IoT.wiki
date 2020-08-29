@@ -24,14 +24,17 @@ Nos aparecerá la siguiente pantalla y le daremos click en la opción "Add devic
 ![wia7](https://user-images.githubusercontent.com/49214324/91627815-cdbc2780-e97f-11ea-8dac-5bfd503184e1.PNG)
 Es importante mencionar que en el espacio de trabajo se pueden tener más de un dispositivo conectado y enviando información. Se recomienda leer las condiciones de uso para ver las limitaciones de uso en el modo "comunitario"
 
-En la lista de dispositivos apareceren diferentes arquitecturas que son soportadas y documentadas por Wia. En este ejemplo tomamos el ESP8266
+En la lista de dispositivos apareceren diferentes arquitecturas que son soportadas y documentadas por Wia. 
 ![wia8](https://user-images.githubusercontent.com/49214324/91627816-ce54be00-e97f-11ea-8e3d-8f5211daface.PNG)
 
-Se coloca un nombre al dispositivo para etiquetar los mensajes
+En este ejemplo tomamos el ESP8266
 ![wia9](https://user-images.githubusercontent.com/49214324/91627817-ce54be00-e97f-11ea-8746-531414f47299.PNG)
 
-Al terminar el proceso de configuración, se obtendrá la siguiente pantalla
+Se coloca un nombre al dispositivo para etiquetar los mensajes
 ![wia10](https://user-images.githubusercontent.com/49214324/91627818-ceed5480-e97f-11ea-8ad4-ce7d0aae9290.PNG)
+
+Al terminar el proceso de configuración, se obtendrá la siguiente pantalla
+![wia11](https://user-images.githubusercontent.com/49214324/91627819-ceed5480-e97f-11ea-8338-9d38ee451cf6.PNG)
 
 El entorno mostrará las claves necesarias para garantizar la confiabilidad de los datos que se envían a la plataforma
 ![wia12](https://user-images.githubusercontent.com/49214324/91628311-09f18700-e984-11ea-8925-d1c76fad2c5c.PNG)
