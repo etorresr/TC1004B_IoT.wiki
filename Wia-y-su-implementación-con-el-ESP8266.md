@@ -38,3 +38,6 @@ Al terminar el proceso de configuración, se obtendrá la siguiente pantalla
 
 El entorno mostrará las claves necesarias para garantizar la confiabilidad de los datos que se envían a la plataforma
 ![wia12](https://user-images.githubusercontent.com/49214324/91628311-09f18700-e984-11ea-8925-d1c76fad2c5c.PNG)
+
+A continuación se muestran los códigos con los que se realiza la transmisión de datos con los sensores desde el ESP8266 al espacio de trabajo que se acaba de crear. 
+
