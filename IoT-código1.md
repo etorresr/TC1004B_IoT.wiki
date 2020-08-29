@@ -22,3 +22,14 @@ char server[] = "api.wia.io"; // sitio web al que se enlaza
 char path[] = "/v1/events"; // trayectoria de los eventos a almacenar
 int port = 80; // puerto que atiende el servicio MQTT
 ```
+Se realiza la inicialización de los módulos de servicio WiFi que están incluidos en la librería del encabezado:
+
+ ```C
+WiFiClient client;
+int status = WL_IDLE_STATUS;
+HttpClient httpClient = HttpClient(client, server, port);
+
+StaticJsonDocument<200> jsonBuffer;
+JsonObject root = jsonBuffer.to<JsonObject>();
+```
+
