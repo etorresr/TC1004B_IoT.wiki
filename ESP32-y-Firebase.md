@@ -1,6 +1,26 @@
 # Comunicación
 El ESP32 permite la conexión con nodos WiFi a 2.4GHz y 5GHz. Por lo tanto mostraremos 2 programas que se pueden emplear para la transmisión de información. Uno en el que usamos una red a través de **SSID** y contraseña (WiFi 2.4GHz, comúnmente) y otro donde se tiene una autentificación a la red a través de **WPA2** (WiFi 5GHz, comúnmente).
 
+## MQTT y ESP32
+Comenzaremos a analizar sólo la conexión a WiFi y un broker genérico para las primeras pruebas de comunicación. Tomaremos las librerías:
+```c
+#include <WiFi.h>
+#include <PubSubClient.h>
+```
+que nos permiten enlazar a nuestro SSID y a paho como broker. Enseguida damos los datos de la red y el broker a conectar.
+```c
+const char* ssid = "nombre_red";
+const char* password = "contraseña";
+const char* mqtt_server = "broker.mqttdashboard.com";
+
+```
+En setup enviamos el puerto que nos dará servicio y llamamos a la funsión _setup_wifi_ para terminar los pasos de la configuración. Habilitamos el UART a 115200 para que podamos ver en el monitor o terminal serial del IDE de Arduino, el avance del proceso de conexión y los posibles errores que surjan. En la función _loop_ especificamos que tópico y elemento vamos a enviar. Puede ser una cadena de caracteres (como en el código mostrado abajo) o un número. Recuerde que la librería que empleamos convierte todo dato enviado en una cadena de caracteres.
+```c
+client.loop();  
+  // for publish
+  randNumber = random(10, 20);
+  client.publish("baz/velocidad", "hola mundo");
+```
 ## SSID
 Las librerías que se van a ocupar para la comunicación con Firebase, son las siguientes:
 ```c
