@@ -19,4 +19,4 @@ Con estos pasos se podrá empezar a usar el ESP8266 para su programación. Los s
 
 [Wia y su implmentación con el esp8266](https://github.com/etorresr/TC1004B_IoT/wiki/Wia-y-su-implementaci%C3%B3n-con-el-ESP8266)
 
-En el siguiente enlace se muestra la forma en la que se puede hacer una conexión del ESP32 con Firebase
+En el siguiente enlace se muestra la forma en la que se puede hacer una conexión del ESP32 con [Firebase] (https://github.com/etorresr/TC1004B_IoT/wiki/Firebase-configuraci%C3%B3n)
