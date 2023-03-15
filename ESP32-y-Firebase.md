@@ -18,5 +18,27 @@ const char* password = "contraseña";
 #define API_KEY "A----U"
 #define DATABASE_URL "https://esp32---.firebaseio.com"
 ```
-Se generan algunas cadenas de configuración para enviarse en el método definido en la libreria Firebase_ESP_Client.h y en la función _setup_ se configura el puerto UART a 115200 y se inicializa la gestión del WiFi. Para ello se tiene la función _setup_wifi_
+Se generan algunas cadenas de configuración para enviarse en el método definido en la libreria Firebase_ESP_Client.h y en la función _setup_ se configura el puerto UART a 115200 y se inicializa la gestión del WiFi. Para ello se tiene la función _setup_wifi_ que mostrará el proceso de conexión a la red a través de la terminal o monitor serial del IDE de Arduino. La función _loop_ se encargará de enviar datos al proyecto de firebase cada 1.5 segundos de acuerdo a la siguiente expresión
+```c
+if (Firebase.ready() && signupOK && (millis() - sendDataPrevMillis > 15000 || sendDataPrevMillis == 0)) {
+    sendDataPrevMillis = millis();
+   // Write an Int number on the database path test/int
+    if (Firebase.RTDB.setInt(&fbdo, "test/int", count)){
+      Serial.println("PASSED");
+      Serial.println("PATH: " + fbdo.dataPath());
+      Serial.println("TYPE: " + fbdo.dataType());
+    }
+    else {
+      Serial.println("FAILED");
+      Serial.println("REASON: " + fbdo.errorReason());
+    }
+    count++;
+```
+Como se observa, se publica en la base de datos bajo el tópico test y en el elemento int un dato entero, como se observa en la figura 1
+
+![f8](https://user-images.githubusercontent.com/49214324/225402627-ea380f39-02ec-4d4a-b7e7-75d6b17e92dc.png)
+
+_Figura 1: Publicación de dato enviado desde el ESP32 hacia Firebase_
+
+El código completo se encuentra en la sección de códigos con el nombre de **ESP32_SSID**
 ## WPA2 
