@@ -41,4 +41,40 @@ Como se observa, se publica en la base de datos bajo el tópico test y en el ele
 _Figura 1: Publicación de dato enviado desde el ESP32 hacia Firebase_
 
 El código completo se encuentra en la sección de códigos con el nombre de **ESP32_SSID**
+
 ## WPA2 
+Las librerías que se van a ocupar para la comunicación con Firebase, son las siguientes:
+```c
+#include <esp_wpa2.h>
+#include <WiFi.h>
+#include <Firebase_ESP_Client.h>
+#include <addons/TokenHelper.h>
+#include "Arduino.h"
+#include "addons/RTDBHelper.h"
+```
+Debe agregarlas como se menciona en la sección inicial de la configuración del ESP32. Enseguida se envían el SSID de la red a emplear, la identificación del usuario, así como las llaves que se generan en el servicio web solicitado en Firebase para la base de datos en tiempo real.
+```c
+const char* ssid = "Tec";
+#define EAP_IDENTITY "etorresr@tec.mx"
+#define EAP_PASSWORD "S....$"
+
+#define API_KEY "A----A"
+#define DATABASE_URL "https://esp32---rtdb.firebaseio.com/"
+```
+Al igual que con el método con SSID se agrega en la función _setup_ la configuración de UART a 115200 para mostrar el proceso de comunicacoión con la red y ayudar a identificar posibles fallas en el enlace o la comunicación con el proyecto en Firebase. Al terminar la conexión se emplea el mismo método para escribir un valor en la base de datos siguiendo la misma lógica dentro de la función _loop_
+```c
+ if (Firebase.ready() && signupOK && (millis() - sendDataPrevMillis > 15000 || sendDataPrevMillis == 0)) {
+    sendDataPrevMillis = millis();
+   // Write an Int number on the database path test/int
+    if (Firebase.RTDB.setInt(&fbdo, "test/int", count)){
+      Serial.println("PASSED");
+      Serial.println("PATH: " + fbdo.dataPath());
+      Serial.println("TYPE: " + fbdo.dataType());
+    }
+    else {
+      Serial.println("FAILED");
+      Serial.println("REASON: " + fbdo.errorReason());
+    }
+    count++;
+```
+El código completo se encuentra en la sección de códigos con el nombre de **ESP32_WPA**
