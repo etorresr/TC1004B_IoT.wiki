@@ -9,4 +9,14 @@ Las librerías que se van a ocupar para la comunicación con Firebase, son las s
 #include <Firebase_ESP_Client.h>
 #include <addons/TokenHelper.h>
 ```
+Debe agregarlas como se menciona en la sección inicial de la configuración del ESP32. Enseguida se envían el SSID y contraseña de la red a emplear, así como las llaves que se generan en el servicio web solicitado en Firebase para la base de datos en tiempo real.
+
+```c
+const char* ssid = "nombre_red";
+const char* password = "contraseña";
+
+#define API_KEY "A----U"
+#define DATABASE_URL "https://esp32---.firebaseio.com"
+```
+Se generan algunas cadenas de configuración para enviarse en el método definido en la libreria Firebase_ESP_Client.h y en la función _setup_ se configura el puerto UART a 115200 y se inicializa la gestión del WiFi. Para ello se tiene la función _setup_wifi_
 ## WPA2 
