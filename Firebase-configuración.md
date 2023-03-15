@@ -45,4 +45,4 @@ _Figura 7: Configuración de cliente anónimo_
 
 _Figura 8: Creación de base de datos en tiempo real y definición de reglas de escritura y lectura_
 
-Ahora es necesario configurar la forma en la que enviamos datos desde el ESP32 hacia la base de datos en tiempo real. Estos elementos están contenidos en la sección ESP32 y firebase
+Ahora es necesario configurar la forma en la que enviamos datos desde el ESP32 hacia la base de datos en tiempo real. Estos elementos están contenidos en la sección [ESP32 y Firebase](https://github.com/etorresr/TC1004B_IoT/wiki/ESP32-y-Firebase)
