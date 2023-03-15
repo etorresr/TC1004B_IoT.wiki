@@ -18,3 +18,5 @@ Al seleccionar el administrador se debe escribir el código del dispositivo a in
 Con estos pasos se podrá empezar a usar el ESP8266 para su programación. Los siguientes elementos del wiki te mostrarán los pasos a seguir
 
 [Wia y su implmentación con el esp8266](https://github.com/etorresr/TC1004B_IoT/wiki/Wia-y-su-implementaci%C3%B3n-con-el-ESP8266)
+
+En el siguiente enlace se muestra la forma en la que se puede hacer una conexión del ESP32 con Firebase
